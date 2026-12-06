@@ -82,4 +82,4 @@ Pastikan *compiler* bahasa C (seperti **GCC / MinGW**) sudah terpasang pada pera
 
 ## Video Presentasi
 
-* **Tautan Video Presentasi (Maksimal 3 Menit):** `[Tempelkan tautan Google Drive / YouTube Unlisted Anda di sini sebelum pengumpulan]`
+* **Tautan Video Presentasi (Maksimal 3 Menit):** `https://www.instagram.com/reel/DgnEL2Ux10G/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==`
