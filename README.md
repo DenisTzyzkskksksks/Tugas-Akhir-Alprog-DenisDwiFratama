@@ -82,4 +82,4 @@ Pastikan *compiler* bahasa C (seperti **GCC / MinGW**) sudah terpasang pada pera
 
 ## Video Presentasi
 
-* **Tautan Video Presentasi (Maksimal 3 Menit):** https://drive.google.com/file/d/1UjybhoBzrPkRKH1VyI1NHE6SaRfPGdvP/view?usp=sharing
+* **Tautan Video Presentasi (Maksimal 3 Menit):**https://drive.google.com/file/d/1SZMwcbngaYx28wwkRBV4v116iPYK-eTr/view?usp=sharing
